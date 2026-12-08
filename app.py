@@ -27,7 +27,7 @@ def quote(n1, n2, n3, n4):
   IrisPredictionModel.fit(X, yEncoded)
   
   prediction = IrisPredictionModel.predict([ [float(n1), float(n2), float(n3), float(n4)]] )
-  returnToOrginal = le.inverse_transform(prediction)
+  returnToOriginal = le.inverse_transform(prediction)
   return returnToOriginal
 
 if __name__ == "__main__":
