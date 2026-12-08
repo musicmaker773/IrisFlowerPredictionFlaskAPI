@@ -28,7 +28,7 @@ def quote(n1, n2, n3, n4):
   
   prediction = IrisPredictionModel.predict([ [float(n1), float(n2), float(n3), float(n4)]] )
   returnToOriginal = le.inverse_transform(prediction)
-  return returnToOriginal
+  return str(returnToOriginal)
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
