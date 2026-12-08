@@ -2,6 +2,5 @@ Flask
 gunicorn
 requests
 flask-cors
-sklearn
-sklearn.preprocessing
+scikit-learn
 pandas
